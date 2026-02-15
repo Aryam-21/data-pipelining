@@ -1,0 +1,36 @@
+# Ignore datasets / images
+images/
+dataset/
+data/
+
+# Ignore model files
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
+*.model
+
+# Ignore checkpoints
+checkpoints/
+weights/
+
+# Ignore logs
+logs/
+*.log
+
+# Ignore cache / temp
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore notebooks checkpoints
+.ipynb_checkpoints/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore Colab / environment junk
+.env
+venv/
